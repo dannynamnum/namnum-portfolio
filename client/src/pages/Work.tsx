@@ -29,18 +29,18 @@ const selectedDesigns = [
     alt: "Babcock Ranch website shown across desktop and tablet displays",
   },
   {
-    slug: "gl-homes",
-    title: "GL Homes",
-    category: "Real Estate · Web",
-    image: "/assets/gl-homes-gallery.png",
-    alt: "GL Homes website shown across a laptop and phone",
-  },
-  {
     slug: "penn-entertainment",
     title: "PENN Entertainment",
     category: "Hospitality · Kiosk",
     image: "/assets/penn-gallery-redacted.png",
     alt: "PENN Play loyalty and casino offer screens displayed across three phones",
+  },
+  {
+    slug: "gl-homes",
+    title: "GL Homes",
+    category: "Real Estate · Web",
+    image: "/assets/gl-homes-gallery.png",
+    alt: "GL Homes website shown across a laptop and phone",
   },
   {
     slug: "payology-app",
