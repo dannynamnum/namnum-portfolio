@@ -10,7 +10,6 @@ import { Nav } from "@/components/site/Nav";
 import { ContactSection } from "@/components/site/ContactSection";
 import { Reveal } from "@/components/site/Reveal";
 import { SectionLabel } from "@/components/site/SectionLabel";
-import { A } from "@/lib/assets";
 import { caseStudies } from "@/lib/caseStudies";
 
 const filters = [
@@ -47,8 +46,8 @@ const selectedDesigns = [
     slug: "payology-app",
     title: "Payology App",
     category: "SaaS · Product",
-    image: A.payAppIpads,
-    alt: "Payology financial platform interface designs shown across tablets",
+    image: "/assets/payology-gallery-redacted.png",
+    alt: "Payology virtual terminal customer-details screen displayed on a tablet",
   },
 ];
 
