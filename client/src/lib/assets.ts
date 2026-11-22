@@ -26,6 +26,7 @@ export const A = {
   // Payology website
   payWebsiteMockup: "/assets/website-mockup-scaled.jpg",
   payWebsiteMockup2: "/assets/websiteMockupv2.webp",
+  payWebsiteHeroFresh: "/assets/feature-payology-website.svg",
   payColorType: "/assets/Color-and-Typography.jpg",
   payBefore: "/assets/check21Before.jpg",
   payAfter: "/assets/PayologyAfter.jpg",
@@ -37,11 +38,13 @@ export const A = {
   payAppAnimation: "/assets/payology-webapp-animation-optimized.gif",
   // Model Showcase
   modelShowcaseHero: "/assets/modelShowcase.jpg",
+  modelShowcaseHeroFresh: "/assets/feature-model-showcase-kiosk.svg",
   modelShowcaseMobile: "/assets/mobileV2.webp",
   modelShowcaseDesktop: "/assets/desktopv3-poster.jpg",
   kitchenIpad: "/assets/3DKitchenOptionsiPad.jpg",
   // Options Catalog
   optionsCatalogHero: "/assets/optionsCatalog.jpg",
+  optionsCatalogHeroFresh: "/assets/feature-options-catalog.svg",
   optionsCatalogIpad: "/assets/OptionsCatalogiPadMockupv3.webp",
   optionsCatalogRecording: "/assets/OptionsCatalogScreenRecrding-poster.jpg",
   kioskMockup: "/assets/SalesCenterKioskMockup2web.jpg",
