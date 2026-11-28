@@ -133,7 +133,7 @@ export const blogPosts: BlogPost[] = [
     },
     relatedInsight: {
       label: "Keep reading: Nobody Had Watched Real People Use It. So I Did.",
-      href: "/insights/nobody-had_watched-real-people-use-it",
+      href: "/insights/nobody-had-watched-real-people-use-it",
       description: "A day on the casino floor watching guests use the PENN kiosks, and the seven fixes that came out of it.",
     },
   },
@@ -602,7 +602,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
-    slug: "nobody-had_watched-real-people-use-it",
+    slug: "nobody-had-watched-real-people-use-it",
     title: "Nobody Had Watched Real People Use It. So I Did.",
     category: "Kiosks",
     date: "2026-07-28",

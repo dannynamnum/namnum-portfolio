@@ -5,6 +5,56 @@
   "framework": null,
   "routes": [
     { "src": "^/strategies-for-growth-and-profitability/?$", "status": 410 },
+    { "src": "^/tech-titans-interviews-with-industry-visionaries(?:/feed)?/?$", "status": 410 },
+    {
+      "src": "^/insights/nobody-had_watched-real-people-use-it/?$",
+      "status": 308,
+      "headers": { "Location": "https://www.namnum.net/insights/nobody-had-watched-real-people-use-it" }
+    },
+    {
+      "src": "^/portfolio/case-study-gl-homes-corporate-website/?$",
+      "status": 308,
+      "headers": { "Location": "https://www.namnum.net/work/gl-homes" }
+    },
+    {
+      "src": "^/portfolio/options-catalog-web-application/?$",
+      "status": 308,
+      "headers": { "Location": "https://www.namnum.net/work/options-catalog" }
+    },
+    {
+      "src": "^/portfolio/interactive-home-discovery-gl-homes-sales-office-kiosk/?$",
+      "status": 308,
+      "headers": { "Location": "https://www.namnum.net/work/model-showcase" }
+    },
+    { "src": "^/project-type/website-design/?$", "status": 404 },
+    { "src": "^/author/dannynamnum(?:/page/2)?/?$", "status": 404 },
+    { "src": "^/wp-content/\\*$", "status": 404 },
+    { "src": "^/wp-content/themes/salient-child/\\*$", "status": 404 },
+    { "src": "^/strategies-for-growth-and-profitability/feed/?$", "status": 404 },
+    { "src": "^/shaping-the-world-with-design-thinking/?$", "status": 404 },
+    { "src": "^/finding-the-right-approach/?$", "status": 404 },
+    { "src": "^/essential-skills-for-career-success/?$", "status": 404 },
+    { "src": "^/leadership-development-investing-in-future-leaders/?$", "status": 404 },
+    { "src": "^/tips-for-thriving-in-a-virtual-world/?$", "status": 404 },
+    { "src": "^/simplifying-life-with-clever-tech-solutions/?$", "status": 404 },
+    { "src": "^/design-inspirations-captivating-visual-stories/?$", "status": 404 },
+    { "src": "^/news-and-updates-from-the-corporate-world/?$", "status": 404 },
+    { "src": "^/empowering-individuals-for-professional-growth/?$", "status": 404 },
+    { "src": "^/showcasing-beautiful-and-functional-designs/?$", "status": 404 },
+    { "src": "^/fueling-ambition-and-achieving-goals/?$", "status": 404 },
+    { "src": "^/rapid-growth-and-expansion-in-the-startup-world/?$", "status": 404 },
+    { "src": "^/revolutionizing-the-way-we-use-applications/?$", "status": 404 },
+    { "src": "^/lessons-learned-from-professional-challenges/?$", "status": 404 },
+    { "src": "^/behind-the-scenes-of-creative-processes/?$", "status": 404 },
+    { "src": "^/exploring-the-latest-innovations/?$", "status": 404 },
+    { "src": "^/unraveling-the-wonders-of-the-digital-world/?$", "status": 404 },
+    { "src": "^/navigating-success-in-the-modern-workplace/?$", "status": 404 },
+    { "src": "^/blockchain-technology-transforming-industries-and-ensuring-security/?$", "status": 404 },
+    { "src": "^/the-role-of-social-media-in-shaping-society/?$", "status": 404 },
+    { "src": "^/how-software-streamlines-business-operations/?$", "status": 404 },
+    { "src": "^/exploring-the-evolution-of-design-trends/?$", "status": 404 },
+    { "src": "^/expert-tips-for-sustainable-growth/?$", "status": 404 },
+    { "src": "^/personal-journeys-to-professional-success/?$", "status": 404 },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
